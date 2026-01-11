@@ -1,1 +1,2 @@
 Francis Truong
+truongfr@oregonstate.edu
